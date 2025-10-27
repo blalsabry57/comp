@@ -1,0 +1,49 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "courses": "Courses",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Innovative Tech Solutions",
+    "subtitle": "We deliver cutting-edge development, cybersecurity, and AI services",
+    "cta": "Explore Our Work"
+  },
+  "services": {
+    "title": "Our Services",
+    "frontend": "Front-end Development",
+    "backend": "Back-end Development",
+    "fullstack": "Full-stack Development",
+    "cybersecurity": "Cybersecurity",
+    "ai": "Artificial Intelligence",
+    "mobile": "Mobile Development",
+    "desktop": "Desktop Development"
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "viewAll": "View All Projects",
+    "filter": "Filter by Type"
+  },
+  "courses": {
+    "title": "Our Courses",
+    "viewAll": "View All Courses",
+    "enroll": "Enroll Now"
+  },
+  "about": {
+    "title": "About Us",
+    "description": "We are a team of passionate developers and tech experts"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "send": "Send Message"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "followUs": "Follow Us"
+  }
+}
